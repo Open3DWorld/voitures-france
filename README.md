@@ -13,8 +13,7 @@
 
 ## Modèles et teintes
 
-✓ : nom de teinte retrouvé sur une page publique (98 sur 98). Les autres noms sont indicatifs. Tous les codes couleur sont approchés.
-11 modèles n’ont que des teintes génériques (blanc, gris métallisé, noir, bleu, rouge).
+16 modèles ont leur propre palette : ✓ signale un nom de teinte présent sur une page publique. Les 11 autres n’ont que des teintes génériques (blanc, gris métallisé, noir, bleu, rouge). Tous les codes couleur sont approchés.
 
 | Modèle | Teintes |
 |---|---|
