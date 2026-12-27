@@ -1,31 +1,50 @@
 # Voitures en France, en 3D
 
-10 voitures et fourgons au format GLB, chacun avec sa propre palette.
+27 voitures et fourgons au format GLB, avec teintes au choix.
 
 ![Aperçu](apercu.jpg)
 
 **[Télécharger tout le pack (ZIP)](../../releases/latest/download/voitures-france.zip)**
 
-- Mètres, avant vers +X, roues au sol.
+- Avant vers +X, roues au sol. La longueur suit la cote du véhicule ; largeur et hauteur sont approximatives.
 - Quatre roues séparées : `roue_avg`, `roue_avd`, `roue_arg`, `roue_ard`.
 - Teintes au choix avec l’extension glTF `KHR_materials_variants`.
+- Modèles de qualité inégale, certains très simplifiés.
 
 ## Modèles et teintes
 
-✓ : nom de teinte retrouvé sur une page publique (17 sur 58). Les autres noms sont indicatifs. Tous les codes couleur sont approchés.
+✓ : nom de teinte retrouvé sur une page publique (98 sur 98). Les autres noms sont indicatifs. Tous les codes couleur sont approchés.
+11 modèles n’ont que des teintes génériques (blanc, gris métallisé, noir, bleu, rouge).
 
 | Modèle | Teintes |
 |---|---|
-| [Audi RS 6 Avant](glb/audi-rs6.glb) | Gris Nardo ✓, Gris Daytona ✓, Noir Mythic, Argent Fleuret ✓, Blanc Glacier ✓, Bleu Navarre ✓, Rouge Tango ✓ |
-| [Dacia Duster](glb/dacia-duster.glb) | Blanc Glacier, Gris Comète ✓, Noir Nacré, Gris Highland ✓, Orange Atacama ✓, Bleu Iron ✓, Rouge Fusion ✓ |
-| [Mercedes Vito](glb/mercedes-vito.glb) | Blanc arctique, Argent brillant, Noir obsidienne, Bleu jaspe, Rouge jupiter |
-| [Opel Corsa B](glb/opel-corsa-b.glb) | Blanc Casablanca, Rouge Magma, Noir, Bleu, Argent Star, Vert |
-| [Peugeot 205](glb/peugeot-205.glb) | Blanc Meije ✓, Rouge Vallelunga ✓, Gris Graphite ✓, Gris Futura ✓, Noir, Bleu Miami ✓ |
-| [Peugeot 504 break](glb/peugeot-504-break.glb) | Blanc Arosa, Beige, Bleu, Vert, Rouge, Gris métallisé |
-| [Renault 4 F4](glb/renault-4-f4.glb) | Blanc, Jaune La Poste, Beige, Bleu, Rouge |
-| [Tesla Model 3](glb/tesla-model-3.glb) | Blanc Nacré Multicouches ✓, Noir Uni, Gris Nuit Métallisé, Bleu Outremer Métallisé, Rouge Multicouches |
-| [Toyota HiAce](glb/toyota-hiace.glb) | Blanc, Gris argent métallisé, Noir métallisé, Bleu foncé, Rouge |
-| [Volkswagen T3](glb/volkswagen-t3.glb) | Blanc Pastel, Ivoire, Rouge Marsala, Bleu Orly, Orange, Vert |
+| [Renault 4 F4](glb/renault-4-f4.glb) | Blanc Glacier ✓, Beige Sirocco ✓, Bleu Angers ✓, Bleu Azur ✓, Blanc Panda ✓ |
+| [Renault 9](glb/renault-9.glb) | Blanc Panda ✓, Beige Aurore ✓, Bordeaux ✓, Bleu Schiste ✓, Bleu Versailles ✓, Argent ✓ |
+| [Renault Clio 1](glb/renault-clio-1.glb) | Blanc Glacier ✓, Bleu Sport ✓, Gris Iceberg ✓, Bleu Nuit ✓, Framboise ✓, Jaune Chrome ✓, Noir ✓ |
+| [Renault Mégane 2](glb/renault-megane-2.glb) | *Teintes génériques* |
+| [Peugeot 205](glb/peugeot-205.glb) | Blanc Meije ✓, Rouge Vallelunga ✓, Gris Graphite ✓, Gris Futura ✓, Bleu Miami ✓, Blanc Banquise ✓ |
+| [Peugeot 504 break](glb/peugeot-504-break.glb) | Blanc Arosa ✓, Beige Céramique ✓, Bleu Caraïbes ✓, Vert Fusain ✓, Rouge Amarante ✓, Gris Argenté ✓ |
+| [Citroën 2CV](glb/citroen-2cv.glb) | Blanc Meije ✓, Beige Colorado ✓, Bleu Céleste ✓, Bleu Lagune ✓, Beige Nevada ✓, Beige Gazelle ✓ |
+| [Dacia Duster](glb/dacia-duster.glb) | Blanc Glacier ✓, Gris Comète ✓, Noir Nacré ✓, Gris Highland ✓, Orange Atacama ✓, Bleu Iron ✓, Rouge Fusion ✓ |
+| [Volkswagen Golf 2](glb/volkswagen-golf-2.glb) | Alpinweiss ✓, Marsrot ✓, Heliosblau ✓, Diamantsilber ✓, Atlasgrau ✓, Kirschrot ✓ |
+| [Volkswagen T3](glb/volkswagen-t3.glb) | *Teintes génériques* |
+| [Opel Corsa B](glb/opel-corsa-b.glb) | *Teintes génériques* |
+| [Ford Focus](glb/ford-focus-2.glb) | *Teintes génériques* |
+| [Fiat Panda](glb/fiat-panda.glb) | Bianco ✓, Arancio ✓, Blu Lord ✓, Azzurro Skipper ✓, Avorio Senegal ✓, Beige Kenia ✓ |
+| [Fiat Uno](glb/fiat-uno.glb) | *Teintes génériques* |
+| [Seat Ibiza](glb/seat-ibiza.glb) | *Teintes génériques* |
+| [Škoda Octavia](glb/skoda-octavia.glb) | Blanc Cristal ✓, Bleu Racing ✓, Rouge Velvet ✓, Noir Magic ✓, Gris Graphite ✓, Orange Phoenix ✓, Vert Mamba ✓ |
+| [Audi RS 6 Avant](glb/audi-rs6.glb) | Gris Nardo ✓, Blanc Glacier ✓, Noir Mythe ✓, Argent Fleuret ✓, Gris Daytona ✓, Bleu Ascari ✓, Rouge Grenadine ✓ |
+| [BMW E21](glb/bmw-e21.glb) | Alpinweiss ✓, Hennarot ✓, Koronagelb ✓, Mintgrün ✓, Basaltblau ✓, Graphit ✓ |
+| [BMW E30](glb/bmw-e30.glb) | Alpinweiss ✓, Brilliantrot ✓, Lapisblau ✓, Delphin ✓, Lazurblau ✓, Burgundrot ✓ |
+| [Mini Cooper](glb/mini-cooper.glb) | Almond Green ✓, Black ✓, Antique Gold ✓, Azure Blue ✓, Aconite ✓, Applejack ✓ |
+| [Mercedes Vito](glb/mercedes-vito.glb) | *Teintes génériques* |
+| [Toyota Corolla E80](glb/toyota-corolla-e80.glb) | *Teintes génériques* |
+| [Toyota HiAce](glb/toyota-hiace.glb) | Blanc Polaire ✓, Rouge Absolu ✓, Bleu de Chine ✓, Bleu Baïkal ✓, Noir ✓, Gris Titane ✓ |
+| [Nissan Micra](glb/nissan-micra.glb) | *Teintes génériques* |
+| [Hyundai Elantra](glb/hyundai-elantra.glb) | *Teintes génériques* |
+| [Kia Ceed](glb/kia-ceed.glb) | *Teintes génériques* |
+| [Tesla Model 3](glb/tesla-model-3.glb) | Blanc Nacré ✓, Noir Uni ✓, Gris Nuit ✓, Bleu Outremer ✓, Rouge ✓ |
 
 ![Toutes les teintes](teintes.jpg)
 
